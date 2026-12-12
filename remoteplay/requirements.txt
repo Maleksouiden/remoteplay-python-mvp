@@ -1,0 +1,12 @@
+aiortc==1.13.0
+aiohttp==3.11.11
+mss==10.0.0
+numpy==2.2.2
+pygame==2.6.1
+av==14.0.1
+# aiortc 1.13.0 cannot complete DTLS with cryptography 51 / OpenSSL 4.1.
+cryptography==50.0.2
+PySide6==6.12.1
+qrcode==8.0
+pillow==13.0.0
+pyinstaller==6.22.3

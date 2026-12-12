@@ -1,0 +1,9 @@
+.venv/
+**/__pycache__/
+*.pyc
+remoteplay/build/
+remoteplay/dist/RemotePlay/
+remoteplay/.venv/
+*.log
+.env
+.env.*
